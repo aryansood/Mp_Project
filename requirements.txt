@@ -1,0 +1,11 @@
+einops
+torch
+numpy
+torchvision
+pandas
+numpy-quaternion
+opencv-python
+lmdb
+tensorboardX
+matplotlib
+tensorboard
